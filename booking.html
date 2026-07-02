@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Somali International Hospital</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo"><h1>SIH</h1></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="booking.html" class="active">booking</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2 class="section-title">Qabso Ballan Caafimaad</h2>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Macluumaadka Bukaan-socodka</legend>
+                    
+                    <div class="form-group">
+                        <label for="fullname">Magacaaga oo Buuxa:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Gali magacaaga" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email-kaaga:</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" minlength="6" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Dooro Xirmada/Qaybta:</label>
+                        <select id="department" name="department">
+                            <option value="basic">Xirmada Asaasiga ($30)</option>
+                            <option value="family">Xirmada Qoyska ($80)</option>
+                            <option value="premium">Xirmada VIP ($150)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nooca Ballanta:</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="urgency" value="normal" checked> Caadi</label>
+                            <label><input type="radio" name="urgency" value="urgent"> Degdeg</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="terms" required> Waxaan ogolaaday shuruudaha</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Faahfaahin dheeri ah:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Halkan ku qor dhibaatada caafimaad..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" style="border: none; width: 100%;">Guri Foomka</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Somali International Hospital. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
